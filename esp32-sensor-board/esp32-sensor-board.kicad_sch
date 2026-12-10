@@ -3108,7 +3108,7 @@
 			(uuid "d6f07bf4-99ed-44e0-be2c-35c83aa83178")
 		)
 		(instances
-			(project "Priject_2__ESP32_build"
+			(project "esp32-sensor-board"
 				(path "/8a127641-f085-4806-8df4-13f28c105096"
 					(reference "R3")
 					(unit 1)
@@ -3178,7 +3178,7 @@
 			(uuid "5774f658-d301-404d-a6c2-84bcc4cc0014")
 		)
 		(instances
-			(project "Priject_2__ESP32_build"
+			(project "esp32-sensor-board"
 				(path "/8a127641-f085-4806-8df4-13f28c105096"
 					(reference "SW2")
 					(unit 1)
@@ -3569,7 +3569,7 @@
 			(uuid "c79dad2e-9fd8-4751-a6b4-ff6f26148e62")
 		)
 		(instances
-			(project "Priject_2__ESP32_build"
+			(project "esp32-sensor-board"
 				(path "/8a127641-f085-4806-8df4-13f28c105096"
 					(reference "C2")
 					(unit 1)
@@ -3843,7 +3843,7 @@
 			(uuid "d9627dcb-177f-472c-9b7c-320453058f3e")
 		)
 		(instances
-			(project "Priject_2__ESP32_build"
+			(project "esp32-sensor-board"
 				(path "/8a127641-f085-4806-8df4-13f28c105096"
 					(reference "R2")
 					(unit 1)
@@ -4045,7 +4045,7 @@
 			(uuid "006e9e6f-b202-4aba-ad5c-73890287b853")
 		)
 		(instances
-			(project "Priject_2__ESP32_build"
+			(project "esp32-sensor-board"
 				(path "/8a127641-f085-4806-8df4-13f28c105096"
 					(reference "#FLG02")
 					(unit 1)

@@ -451,7 +451,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Priject_2__ESP32_build.kicad_pro",
+    "filename": "esp32-sensor-board.kicad_pro",
     "version": 3
   },
   "net_settings": {

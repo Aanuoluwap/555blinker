@@ -22,7 +22,7 @@ The circuit is configured as an astable multivibrator, flashing the LED (D1). Th
 
 ### 2. Project 2: ESP32 Build ✅ Complete
 
-Located in `Priject_2__ESP32_build/`.
+Located in `esp32-sensor-board/`.
 
 A compact 2-layer ESP32 temperature & humidity sensor board (55.3 × 34.5 mm). An ESP32-WROOM-32 module reads an AM2302 (DHT22) sensor, powered from a 2-pin input through an AMS1117-3.3 regulator. The module's PCB antenna overhangs the board edge, as Espressif recommends, so there is no copper beneath it.
 
@@ -42,10 +42,10 @@ A compact 2-layer ESP32 temperature & humidity sensor board (55.3 × 34.5 mm). A
 - DRC: 0 errors, 0 unconnected items, PCB matches schematic. The only warnings are for the module's silkscreen, which is intentionally clipped where the antenna overhangs the edge.
 - Solid GND pour on both layers with stitching vias; 0.5–0.6 mm power tracks, 0.25 mm signal tracks, 0.2 mm clearance (fits JLCPCB standard 2-layer rules)
 
-**Manufacturing files** (`Priject_2__ESP32_build/fab/`):
-- `Priject_2__ESP32_build-gerbers.zip`: Gerbers + Excellon drill files, ready to upload to a PCB fab
-- `Priject_2__ESP32_build-BOM.csv`: bill of materials
-- `Priject_2__ESP32_build-top-pos.csv`: pick-and-place positions for assembly
+**Manufacturing files** (`esp32-sensor-board/fab/`):
+- `esp32-sensor-board-gerbers.zip`: Gerbers + Excellon drill files, ready to upload to a PCB fab
+- `esp32-sensor-board-BOM.csv`: bill of materials
+- `esp32-sensor-board-top-pos.csv`: pick-and-place positions for assembly
 
 To flash the ESP32: hold **BOOT** (SW2), tap **RESET** (SW1), then release BOOT.
 
@@ -56,9 +56,9 @@ To flash the ESP32: hold **BOOT** (SW2), tap **RESET** (SW1), then release BOOT.
 ├── 555 blinker.kicad_pro    # 555 Blinker Project File
 ├── 555 blinker.kicad_sch    # Schematic
 ├── 555 blinker.kicad_pcb    # PCB Layout
-└── Priject_2__ESP32_build/  # ESP32 Project Folder
-    ├── Priject_2__ESP32_build.kicad_sch
-    ├── Priject_2__ESP32_build.kicad_pcb
+└── esp32-sensor-board/  # ESP32 Project Folder
+    ├── esp32-sensor-board.kicad_sch
+    ├── esp32-sensor-board.kicad_pcb
     └── fab/                 # Gerber zip, BOM, placement file
 ```
 

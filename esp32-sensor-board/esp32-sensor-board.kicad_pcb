@@ -170,7 +170,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/28bbd13d-efa1-47b4-9c2a-4025b1cb323a")
 		(sheetname "/")
-		(sheetfile "Priject_2__ESP32_build.kicad_sch")
+		(sheetfile "esp32-sensor-board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1.6 -0.955)
@@ -390,7 +390,7 @@
 		)
 		(path "/b88f827f-3fc8-4ce6-b948-ed07fce55bca")
 		(sheetname "/")
-		(sheetfile "Priject_2__ESP32_build.kicad_sch")
+		(sheetfile "esp32-sensor-board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.75 -1)
@@ -958,7 +958,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c11984c7-6f6a-416d-bd9a-26461de2e677")
 		(sheetname "/")
-		(sheetfile "Priject_2__ESP32_build.kicad_sch")
+		(sheetfile "esp32-sensor-board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -1159,7 +1159,7 @@
 		(property ki_fp_filters "ESP32?WROOM?32*")
 		(path "/8dd0a65a-cc48-4f1e-9143-67d4abbaa220")
 		(sheetname "/")
-		(sheetfile "Priject_2__ESP32_build.kicad_sch")
+		(sheetfile "esp32-sensor-board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -9.12 9.88)
@@ -2118,7 +2118,7 @@
 		(property ki_fp_filters "SOT?223*TabPin2*")
 		(path "/35419b91-e9bb-4963-9907-fb19b831f127")
 		(sheetname "/")
-		(sheetfile "Priject_2__ESP32_build.kicad_sch")
+		(sheetfile "esp32-sensor-board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.85 -3.41)
@@ -2381,7 +2381,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/39ea6867-ca0f-4a3d-800a-254c4a2ba229")
 		(sheetname "/")
-		(sheetfile "Priject_2__ESP32_build.kicad_sch")
+		(sheetfile "esp32-sensor-board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.727064 -0.91)
@@ -2580,7 +2580,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/b64bab54-d1f6-4b4d-bf57-a36be2c0c4bf")
 		(sheetname "/")
-		(sheetfile "Priject_2__ESP32_build.kicad_sch")
+		(sheetfile "esp32-sensor-board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.32 -0.955)
@@ -2800,7 +2800,7 @@
 		)
 		(path "/43cad0ff-d8aa-45c9-a79c-07dc7194039b")
 		(sheetname "/")
-		(sheetfile "Priject_2__ESP32_build.kicad_sch")
+		(sheetfile "esp32-sensor-board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.75 -1)
@@ -3368,7 +3368,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/ef5f3b57-55c1-47cc-bb2c-3a719b574146")
 		(sheetname "/")
-		(sheetfile "Priject_2__ESP32_build.kicad_sch")
+		(sheetfile "esp32-sensor-board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.727064 -0.91)
@@ -3567,7 +3567,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c937984b-2c73-4481-92e1-88bcaaacd816")
 		(sheetname "/")
-		(sheetfile "Priject_2__ESP32_build.kicad_sch")
+		(sheetfile "esp32-sensor-board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.727064 0.91)
@@ -3766,7 +3766,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/30aebe5e-a782-4f23-a728-64c3281dc025")
 		(sheetname "/")
-		(sheetfile "Priject_2__ESP32_build.kicad_sch")
+		(sheetfile "esp32-sensor-board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1.38 -0.46)
@@ -4097,7 +4097,7 @@
 		(property ki_fp_filters "ASAIR*AM2302*P2.54mm*")
 		(path "/5601c4e7-a2f1-4b39-89d6-f17aad30b71d")
 		(sheetname "/")
-		(sheetfile "Priject_2__ESP32_build.kicad_sch")
+		(sheetfile "esp32-sensor-board.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -4.24 -2.85)
