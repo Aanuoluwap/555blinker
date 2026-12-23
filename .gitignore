@@ -16,3 +16,5 @@ _autosave-*
 *.rpt
 *-job.gbrjob
 *.gbrjob
+# PlatformIO build output
+.pio/

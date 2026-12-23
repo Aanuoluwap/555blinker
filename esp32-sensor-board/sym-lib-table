@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "esp32-sensor-board")(type "KiCad")(uri "${KIPRJMOD}/esp32-sensor-board.kicad_sym")(options "")(descr "CH340C with V3 marked for 3.3 V supply"))
+)
